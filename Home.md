@@ -1,6 +1,7 @@
 Welcome to the Exercise2 wiki! This project was created in response to a request during an interview to complete a sample project. Here are the requirements that were given:
 
 **Coding Example Option #2:**
+
 Write an app (can be iPhone, iPad, or Both) that displays four different colors. It also needs to display two input fields where the user can input unsigned integers. You will also need to display a button.
 
 The user will tap a color to select it.
