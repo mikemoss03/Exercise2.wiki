@@ -10,4 +10,4 @@ For example, if the user selected blue, red, and green then entered 4 in the fir
 
 BONUS: For bonus points, add a button that gives the user the option to save the image they created to their photos app.
 
-![dots](https://app.box.com/s/vo9g34nzipl3kn2ycr0twusxd541vg1r)
+![dots](https://app.box.com/representation/file_version_44589448318/image_2048/1.png)
